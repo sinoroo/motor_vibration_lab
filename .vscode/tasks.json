@@ -1,0 +1,1 @@
+{"version":"2.0.0","tasks":[{"label":"Run Option B GUI","type":"shell","command":"${command:python.interpreterPath}","args":["-m","motor_vibration_lab.gui"],"group":{"kind":"build","isDefault":true},"problemMatcher":[]}]}

@@ -1,0 +1,25 @@
+{
+  "recommendation": "PASS",
+  "checks": [
+    {
+      "name": "compile",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "pytest",
+      "status": "PASS",
+      "detail": "........................................................................ [ 47%]\r\n........................................................................ [ 95%]\r\n.......                                                                  [100%]\r\n151 passed in 204.10s (0:03:24)\r\nGood news: It is possible to use REFPROP on your system! However, the library \ncould not be loaded. Please make sure that REFPROP is available on your system.\n\nNeither found in current location nor found in system PATH.\nIf you already obtained a copy of REFPROP from http://www.nist.gov/srd/, \nadd location of REFPROP to the PATH environment variable or your library path.\n\nIn case you do not use Windows, have a look at https://github.com/jowr/librefprop.so \nto find instructions on how to compile your own version of the REFPROP library.\n\nCOOLPROP_REFPROP_ROOT: ?\nALTERNATIVE_REFPROP_PATH: C:\\workspace\\python\\motor_vibration_lab_fullstack\nERROR: Could not load REFPROP (REFPRP64.dll) due to: 126. Make sure the library is in your system search path. In case you run 64bit Windows and you have a REFPROP license, try installing the 64bit DLL from NIST. \n"
+    },
+    {
+      "name": "skipped-tests",
+      "status": "PASS",
+      "detail": "0 skip line(s); HARNESS_REQUIRE_NO_SKIPS=1"
+    },
+    {
+      "name": "dependency-boundary",
+      "status": "PASS",
+      "detail": ""
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+# GitHub Copilot repository instructions
+Follow `AGENTS.md`. Prefer typed, pure functions and dependency injection. Use SI units internally and suffix public names with units (`rpm`, `_hz`, `_m`, `_pa`). Do not guess library APIs: inspect the installed version or isolate it behind adapters. Do not edit baselines merely to make tests pass. State assumptions in PR descriptions. Generated code must include tests and must not add network calls, telemetry, secrets, or synthetic data presented as real.

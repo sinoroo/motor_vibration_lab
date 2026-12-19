@@ -1,0 +1,18 @@
+name: Harness improvement
+description: A scoped, verifiable improvement
+body:
+  - type: textarea
+    id: problem
+    attributes: {label: Problem and user impact}
+    validations: {required: true}
+  - type: textarea
+    id: acceptance
+    attributes: {label: Acceptance criteria and tolerances}
+    validations: {required: true}
+  - type: dropdown
+    id: truth
+    attributes: {label: Data truth label, options: [Synthetic, Computed, Measured, Not applicable]}
+    validations: {required: true}
+  - type: textarea
+    id: evidence
+    attributes: {label: Required evidence}
